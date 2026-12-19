@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "deque": "cpp",
+        "string": "cpp",
+        "vector": "cpp",
+        "system_error": "cpp",
+        "array": "cpp"
+    },
+    "C_Cpp.default.compilerPath": "C:/mingw-w64/mingw64/bin/g++.exe"
+}
